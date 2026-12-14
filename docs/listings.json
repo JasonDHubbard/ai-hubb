@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 8:25 AM CST",
+  "generatedAt": "2026-12-14 8:10 AM CST",
   "capCAD": 301000,
   "businesses": [
     {
@@ -179,8 +179,8 @@
       "categoryDetail": "Beauty / hair salon & barber",
       "summary": "Hair salon and barber offering men's and women's haircuts plus manicures.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/hair-salon-and-barber-for-sell/1736372967"
       ],
@@ -212,7 +212,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Very sparse Kijiji ad (posted Apr 2026, still active). No financials, lease, or contact details in text. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/hair-salon-and-barber-for-sell/1736372967 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Very sparse Kijiji ad (posted Apr 2026, still active). No financials, lease, or contact details in text. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/hair-salon-and-barber-for-sell/1736372967 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1736372967 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -305,8 +305,8 @@
       "categoryDetail": "Food / sushi franchise",
       "summary": "Turnkey Bento Sushi counter inside a high-volume Leduc grocery store. Simple owner-operator model with franchisor training and operational support. Inventory not included.",
       "createdDate": "2026-09-28",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/5421-50-st-leduc-alberta/1742237024",
         "https://www.realtor.ca/real-estate/30164547/5421-50-st-leduc"
@@ -341,7 +341,7 @@
       "saleType": "Franchise resale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Address and MLS via Kijiji commercial posting. Revenue/cash flow not published on public page. | 2026-10-05: Realtor.ca MLS 45463440 at CAD 30k; inventory not included per listing. | 2026-12-07: set Delisted — Kijiji ad expired/removed; listing not present in AlbertaSell DDF; realtor.ca page blocked",
+      "dataNotes": "Address and MLS via Kijiji commercial posting. Revenue/cash flow not published on public page. | 2026-10-05: Realtor.ca MLS 45463440 at CAD 30k; inventory not included per listing. | 2026-12-07: set Delisted — Kijiji ad expired/removed; listing not present in AlbertaSell DDF; realtor.ca page blocked | 2026-12-14: restored to Listed — official MaxWell IDX MLS 45463440 Status Active at $30,000; Kijiji DDF ad 1742237024 ACTIVE at $30,000; AlbertaSell detail page for Realtor.ca 30164547 available at $30,000 (realtor.ca itself 403). Earlier Delisted decision relied on a truncated Kijiji fetch.",
       "sellingReason": null
     },
     {
@@ -858,7 +858,7 @@
       "categoryDetail": "Moving / junk removal",
       "summary": "7-year moving and junk removal brand; contractor model, no owned vehicles/employees; storage unit only. Est. 2019.",
       "createdDate": "2026-09-20",
-      "updatedDate": "2026-09-20",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://canada.businessesforsale.com/canadian/very-profitable-lean-moving-business-available-edmonton.aspx"
@@ -869,7 +869,7 @@
       "listingSiteNames": [
         "BusinessesForSale.com"
       ],
-      "askingCAD": 52500,
+      "askingCAD": 28500,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -891,7 +891,7 @@
       "saleType": "Business / asset",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: BusinessesForSale Canada.",
+      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: BusinessesForSale Canada. | 2026-12-14: BusinessesForSale page still live; asking now $28,500 CAD (was $52,500), tagged Quick Sale.",
       "sellingReason": null
     },
     {
@@ -1204,11 +1204,12 @@
       "categoryDetail": "Beauty / spa franchise (waxing, nails, facials, lash & brow)",
       "summary": "Local Frilly Lilly franchise offering waxing, nails, facials, lash and brow services. Loyal clientele and repeat customers. Current owner has run it for almost 3 years.",
       "createdDate": "2026-10-19",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/5206-50-st-leduc-alberta/1744840151",
-        "https://www.realtor.ca/real-estate/30395469/5206-50-st-leduc"
+        "https://www.realtor.ca/real-estate/30395469/5206-50-st-leduc",
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/5206-50-st-leduc-alberta/1747045972"
       ],
       "listingDomainUrls": [
         "https://www.kijiji.ca",
@@ -1218,7 +1219,7 @@
         "Kijiji",
         "Realtor.ca"
       ],
-      "askingCAD": 69000,
+      "askingCAD": 59000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -1240,7 +1241,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "REALTOR.ca DDF feed ad on Kijiji (MLS 45717191, posted 2026-10-15). Agent name not shown in the feed text. Revenue, cash flow and lease not disclosed. | 2026-11-30: Delisted — Kijiji ad expired/removed; official MaxWell listing-ereb/45717191 returns Listing Not Found; listing no longer in the AlbertaSell Realtor.ca business feed (realtor.ca URL 403).",
+      "dataNotes": "REALTOR.ca DDF feed ad on Kijiji (MLS 45717191, posted 2026-10-15). Agent name not shown in the feed text. Revenue, cash flow and lease not disclosed. | 2026-11-30: Delisted — Kijiji ad expired/removed; official MaxWell listing-ereb/45717191 returns Listing Not Found; listing no longer in the AlbertaSell Realtor.ca business feed (realtor.ca URL 403). | 2026-12-14: restored to Listed — official MaxWell IDX MLS 45717191 now Status Active at $59,000; new Kijiji DDF ad 1747045972 (posted 2026-12-04) ACTIVE at $59,000; AlbertaSell detail page for Realtor.ca 30395469 available at $59,000. Asking reduced from $69,000 to $59,000. New Kijiji URL added.",
       "sellingReason": null
     },
     {
@@ -1462,7 +1463,7 @@
       "categoryDetail": "Business (verify type)",
       "summary": "Edmonton business listing at $75,000. Full category not confirmed.",
       "createdDate": "2026-09-20",
-      "updatedDate": "2026-10-03",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.realtor.ca/ab/edmonton/businesses-for-sale"
@@ -1495,7 +1496,7 @@
       "saleType": null,
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: REALTOR.ca. | 2026-10-03 check: stored URL is the REALTOR.ca Edmonton businesses-for-sale directory (HTTP 200), not a single listing page; specific address not confirmed. Status left Listed. | 2026-10-19: status re-check blocked, left Listed — Record has only the Realtor.ca Edmonton businesses directory URL (no listing ID); Realtor.ca security check blocks curl. | 2026-10-26: status re-check blocked, left Listed — Only URL is the Realtor.ca Edmonton businesses directory (no listing ID); curl gets Incapsula 403. Cannot confirm. | 2026-11-16: status re-check blocked (Realtor.ca 403 (directory-style URL)), left Listed.",
+      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: REALTOR.ca. | 2026-10-03 check: stored URL is the REALTOR.ca Edmonton businesses-for-sale directory (HTTP 200), not a single listing page; specific address not confirmed. Status left Listed. | 2026-10-19: status re-check blocked, left Listed — Record has only the Realtor.ca Edmonton businesses directory URL (no listing ID); Realtor.ca security check blocks curl. | 2026-10-26: status re-check blocked, left Listed — Only URL is the Realtor.ca Edmonton businesses directory (no listing ID); curl gets Incapsula 403. Cannot confirm. | 2026-11-16: status re-check blocked (Realtor.ca 403 (directory-style URL)), left Listed. | 2026-12-14: status re-check blocked, left Listed — only URL is the Realtor.ca Edmonton businesses directory (no listing ID); Realtor.ca 403.",
       "sellingReason": null
     },
     {
@@ -1504,8 +1505,8 @@
       "categoryDetail": "Food / restaurant asset sale",
       "summary": "Turnkey restaurant asset sale: equipment and assets in an approx. 2,000 SF restaurant, including exhaust hoods, cooking line, tandoor oven, fryer, coolers and freezers, prep tables, and smallwares. Sold as-is. The buyer signs a new 5-year lease at $15/SF base plus $12/SF operating costs.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-10-05",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/29886148/45b-superior-street-devon"
       ],
@@ -1537,7 +1538,7 @@
       "saleType": "Asset sale (equipment only; as-is)",
       "propertyArrangement": "New lease with landlord; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® 45050373 (EREB). leaseMonthlyCAD computed as (15+12)×2,000/12 = 4,500 from the listing's per-SF figures. Not an operating business.",
+      "dataNotes": "Realtor.ca MLS® 45050373 (EREB). leaseMonthlyCAD computed as (15+12)×2,000/12 = 4,500 from the listing's per-SF figures. Not an operating business. | 2026-12-14: Delisted — MLS 45050373: MaxWell listing-ereb/45050373 Listing Not Found (official and polaris hosts); Moore's Realty 404; AlbertaSell detail page for Realtor.ca 29886148 says 'Property unavailable'; absent from AlbertaSell /api/listings and MaxWell IDX cards. Realtor.ca itself 403; search snippets still show the listing but appear stale (cached).",
       "sellingReason": null
     },
     {
@@ -1764,8 +1765,8 @@
       "categoryDetail": "Waste / bin rental & junk removal",
       "summary": "Established Edmonton-area bin rental/junk removal operation with bins, roll-off trailer, truck, customer base, phone, Facebook, branding, and email. Years of repeat customers.",
       "createdDate": "2026-09-28",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/bin-rental-junk-removal-business/1740999364"
       ],
@@ -1775,7 +1776,7 @@
       "listingSiteNames": [
         "Kijiji"
       ],
-      "askingCAD": 80000,
+      "askingCAD": 70000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -1797,7 +1798,7 @@
       "saleType": "Business / asset sale",
       "propertyArrangement": null,
       "clientOrContractNotes": "Existing customer base; business phone, Facebook, email, company name/branding included",
-      "dataNotes": "Revenue/SDE not published. Confidential info to qualified buyers only. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/bin-rental-junk-removal-business/1740999364 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Revenue/SDE not published. Confidential info to qualified buyers only. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/bin-rental-junk-removal-business/1740999364 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1740999364 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text. Asking price on the live ad is $70,000 (was $80,000); askingCAD updated.",
       "sellingReason": "Other commitments"
     },
     {
@@ -2157,8 +2158,8 @@
       "categoryDetail": "Restaurant / Somali & African cuisine",
       "summary": "Established Somali restaurant serving Banaadiri and African cuisine, suited to an owner-operator. Room to grow dine-in, takeout, delivery, catering and events. The lease includes two one-bedroom suites that can house staff or be rented out.",
       "createdDate": "2026-11-02",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/restaurant-for-sale/1745397523"
       ],
@@ -2190,7 +2191,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745397523, posted 2026-10-27. No financials. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/restaurant-for-sale/1745397523 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745397523, posted 2026-10-27. No financials. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/restaurant-for-sale/1745397523 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745397523 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -2241,8 +2242,8 @@
       "categoryDetail": "Business (verify type)",
       "summary": "Established owner-operated donair and shawarma restaurant in busy Oliver retail plaza. Dining area, commercial kitchen, street-front visibility, take-out/delivery traffic, favourable lease. Do not approach staff; training available.",
       "createdDate": "2026-09-20",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/ab/edmonton/businesses-for-sale",
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/11722-104-avenue-nw-edmonton-alberta/1738813685",
@@ -2278,7 +2279,7 @@
       "saleType": "Business / leasehold sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: REALTOR.ca. | Previously untyped listing; Kijiji confirms donair/shawarma. MLS® #A2318332. Do not approach staff. | 2026-10-05: Adds the direct Realtor.ca page (MLS A2318332), replacing reliance on the directory URL. Still listed at CAD 99k; 774 sf; 121 days on Realtor.ca. | 2026-12-07: Kijiji ad expired/removed; realtor.ca blocked; AlbertaSell DDF still shows MLS A2318332 / key 29860932 at $99,000. Status left Listed.",
+      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: REALTOR.ca. | Previously untyped listing; Kijiji confirms donair/shawarma. MLS® #A2318332. Do not approach staff. | 2026-10-05: Adds the direct Realtor.ca page (MLS A2318332), replacing reliance on the directory URL. Still listed at CAD 99k; 774 sf; 121 days on Realtor.ca. | 2026-12-07: Kijiji ad expired/removed; realtor.ca blocked; AlbertaSell DDF still shows MLS A2318332 / key 29860932 at $99,000. Status left Listed. | 2026-12-14: Delisted — MLS A2318332 shows 'STATUS: Off Market — This property is no longer on the market or has been removed' on the Team Shillington Pillar 9 mirror; AlbertaSell detail page for Realtor.ca 29860932 says 'Property unavailable'; MaxWell pwmls A2318332 Listing Not Found; Kijiji ad already removed. Realtor.ca itself 403; search snippets still say Active but appear stale.",
       "sellingReason": null
     },
     {
@@ -2329,8 +2330,8 @@
       "categoryDetail": "Retail / liquor store",
       "summary": "About 900 sq ft liquor store in a busy plaza 'in the heart of the city', surrounded by hundreds of townhouses and homes within walking distance. It has a back door for deliveries, a washroom and a small kitchen/storage area. Plenty of plaza parking. Reasonable rent, and the lease includes renewal options.",
       "createdDate": "2026-10-26",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/business-for-sale/1745181257"
       ],
@@ -2362,7 +2363,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased premises in a plaza",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745181257 (posted 2026-10-22), titled only 'Business for sale'. No revenue, cash flow or inventory figures. The ask ($99k) differs from the existing liquor-store records, so it is treated as new. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/business-for-sale/1745181257 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745181257 (posted 2026-10-22), titled only 'Business for sale'. No revenue, cash flow or inventory figures. The ask ($99k) differs from the existing liquor-store records, so it is treated as new. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/business-for-sale/1745181257 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745181257 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -2822,7 +2823,7 @@
       "categoryDetail": "Leisure / party bike",
       "summary": "15-person party bikes operating Whyte Ave and Downtown since 2017. EBITDA ~$80,000 noted in snippet.",
       "createdDate": "2026-09-20",
-      "updatedDate": "2026-12-07",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.bizbuysell.com/canada-businesses-for-sale/2/",
@@ -2865,7 +2866,7 @@
       "saleType": null,
       "propertyArrangement": "Leased",
       "clientOrContractNotes": null,
-      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: BizBuySell. | 2026-09-21 refresh: BizQuest Alberta results page independently shows an established party bike business for sale at $120,000, operating for 7 years with an active liquor licence. | BFS now shows Asking Price $250,000 (was $120,000 in index). Same Whyte Ave / Downtown 15-person bike tour operation since 2017. Add BFS URL; prior BizBuySell/BizQuest generic search URLs remain. | 2026-10-05: BizBuySell Edmonton now shows $120,000 (EBITDA $80,000) while the BFS mirror still shows $250,000. Last week the record moved from $120k to $250k because of BFS. I did not change askingCAD; the two mirrors disagree, so confirm with the seller. BFS shows 14 employees, absentee ownership, and a long-term lease off Whyte Ave. | 2026-10-19: 2026-10-19: BizQuest Alberta card still shows 'Established Party Bike Business' at CAD 120,000 while this record holds CAD 250,000 — unresolved cross-site price conflict; left askingCAD unchanged pending a direct listing URL. | 2026-10-26: DealStream lists it by name as \"Urban Pedal Tours Edmonton\": est. 2017, Edmonton-only, award-winning, up to 15 riders per tour in Old Strathcona and downtown. Listed Sep 8, 2025, renewed Jun 8, 2026. Asking price on request, so it does not resolve the $120k vs $250k conflict. | 2026-10-26: DealStream names the business (Urban Pedal Tours Edmonton). Same operation; still live. | 2026-10-26: price change seen on re-check | 2026-10-26: dead URL(s) https://canada.businessesforsale.com/canadian/party-bike-experience-in-edmonton.aspx; still active elsewhere | 2026-11-02: BFS URL still 404; DealStream (DataDome-blocked this week) Edmonton leisure category snippet still shows \"Urban Pedal Tours Edmonton\"; left Listed. | 2026-11-09: BusinessesForSale party-bike-experience-in-edmonton.aspx returns 404; BizBuySell, BizQuest and DealStream URLs blocked (403) so status left Listed | 2026-11-16: BusinessesForSale party-bike URL still 404; BizBuySell, BizQuest and unique DealStream URL 27uvj0 still blocked (403), so status left Listed. | 2026-11-23: Unique BusinessesForSale party-bike-experience-in-edmonton.aspx is 404. Remaining BizBuySell/BizQuest URLs are search pages (403). Unique DealStream URL still blocked (403), so listingStatus left Listed. | 2026-12-07: BusinessesForSale page 404; BizBuySell, BizQuest and DealStream listing URLs blocked (403). Status left Listed because aggregator pages could not be confirmed gone.",
+      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: BizBuySell. | 2026-09-21 refresh: BizQuest Alberta results page independently shows an established party bike business for sale at $120,000, operating for 7 years with an active liquor licence. | BFS now shows Asking Price $250,000 (was $120,000 in index). Same Whyte Ave / Downtown 15-person bike tour operation since 2017. Add BFS URL; prior BizBuySell/BizQuest generic search URLs remain. | 2026-10-05: BizBuySell Edmonton now shows $120,000 (EBITDA $80,000) while the BFS mirror still shows $250,000. Last week the record moved from $120k to $250k because of BFS. I did not change askingCAD; the two mirrors disagree, so confirm with the seller. BFS shows 14 employees, absentee ownership, and a long-term lease off Whyte Ave. | 2026-10-19: 2026-10-19: BizQuest Alberta card still shows 'Established Party Bike Business' at CAD 120,000 while this record holds CAD 250,000 — unresolved cross-site price conflict; left askingCAD unchanged pending a direct listing URL. | 2026-10-26: DealStream lists it by name as \"Urban Pedal Tours Edmonton\": est. 2017, Edmonton-only, award-winning, up to 15 riders per tour in Old Strathcona and downtown. Listed Sep 8, 2025, renewed Jun 8, 2026. Asking price on request, so it does not resolve the $120k vs $250k conflict. | 2026-10-26: DealStream names the business (Urban Pedal Tours Edmonton). Same operation; still live. | 2026-10-26: price change seen on re-check | 2026-10-26: dead URL(s) https://canada.businessesforsale.com/canadian/party-bike-experience-in-edmonton.aspx; still active elsewhere | 2026-11-02: BFS URL still 404; DealStream (DataDome-blocked this week) Edmonton leisure category snippet still shows \"Urban Pedal Tours Edmonton\"; left Listed. | 2026-11-09: BusinessesForSale party-bike-experience-in-edmonton.aspx returns 404; BizBuySell, BizQuest and DealStream URLs blocked (403) so status left Listed | 2026-11-16: BusinessesForSale party-bike URL still 404; BizBuySell, BizQuest and unique DealStream URL 27uvj0 still blocked (403), so status left Listed. | 2026-11-23: Unique BusinessesForSale party-bike-experience-in-edmonton.aspx is 404. Remaining BizBuySell/BizQuest URLs are search pages (403). Unique DealStream URL still blocked (403), so listingStatus left Listed. | 2026-12-07: BusinessesForSale page 404; BizBuySell, BizQuest and DealStream listing URLs blocked (403). Status left Listed because aggregator pages could not be confirmed gone. | 2026-12-14: status re-check incomplete, left Listed — BusinessesForSale page 404; BizBuySell, BizQuest and DealStream URLs blocked (403).",
       "sellingReason": null
     },
     {
@@ -3272,8 +3273,8 @@
       "categoryDetail": "Waste / roll-off bin rental (asset sale)",
       "summary": "Asset sale of a roll-off bin operation with an active client list: 26 cable-lift bins (8, 10, 14 and 20 yd), a 2008 Fabrox triple-axle cable roll-off trailer, and a 2003 F550 with a cable roll-off system that needs work. About 60–70% of bins are on client sites year-round, serving builders and residential customers.",
       "createdDate": "2026-11-02",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/roll-off-bin-business-assets-for-sale/1745531590"
       ],
@@ -3305,7 +3306,7 @@
       "saleType": "Asset sale (assets + active client list; no business name, phone, email or website)",
       "propertyArrangement": null,
       "clientOrContractNotes": "Services several builders plus residential one-off customers year-round.",
-      "dataNotes": "Kijiji ad 1745531590, posted 2026-10-30. GST applicable. No vendor financing; the seller can refer a financing company. No revenue figures. Distinct from the existing bin rental & junk removal record ($80k, 110 St NW). | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/roll-off-bin-business-assets-for-sale/1745531590 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745531590, posted 2026-10-30. GST applicable. No vendor financing; the seller can refer a financing company. No revenue figures. Distinct from the existing bin rental & junk removal record ($80k, 110 St NW). | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/roll-off-bin-business-assets-for-sale/1745531590 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745531590 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -3868,8 +3869,8 @@
       "categoryDetail": "Food / restaurant (donair/shawarma-ready)",
       "summary": "Fully equipped, renovated restaurant of 1,900+ sq. ft. off Stony Plain Road and 156 Street, steps from the future LRT. Large kitchen with make-up air and a walk-in cooler and freezer. Low rent, a good lease term, and a 5-year option. Suited to donair or shawarma. The seller will train.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-10-05",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30123354/edmonton"
       ],
@@ -3901,7 +3902,7 @@
       "saleType": "Business / restaurant sale (menu may change)",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® 45406703 (EREB). Current concept not stated; no financials.",
+      "dataNotes": "Realtor.ca MLS® 45406703 (EREB). Current concept not stated; no financials. | 2026-12-14: Delisted — MLS 45406703: MaxWell listing-ereb/45406703 Listing Not Found; AlbertaSell detail page for Realtor.ca 30123354 says 'Property unavailable'; absent from AlbertaSell /api/listings and MaxWell IDX cards. Realtor.ca itself 403; search snippets still show the listing but appear stale (cached).",
       "sellingReason": null
     },
     {
@@ -4472,8 +4473,8 @@
       "categoryDetail": "Food / full-service restaurant",
       "summary": "Well-known, highly visible restaurant in downtown Leduc, owner-operated for 17 years, with steady clientele. Liquor licence, 96 seats, about 2,300 sq. ft. Low rent. Fully equipped kitchen with many new items.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-10-05",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30133434/leduc"
       ],
@@ -4505,7 +4506,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® 45417038 (EREB). Owner-operated 17 years (established year not stated). No financials.",
+      "dataNotes": "Realtor.ca MLS® 45417038 (EREB). Owner-operated 17 years (established year not stated). No financials. | 2026-12-14: Delisted — MLS 45417038: MaxWell listing-ereb/45417038 Listing Not Found; C21 Bravo page 410; AlbertaSell detail page for Realtor.ca 30133434 says 'Property unavailable'; absent from AlbertaSell /api/listings and MaxWell IDX cards. Realtor.ca itself 403; search snippets still show the listing but appear stale (cached).",
       "sellingReason": null
     },
     {
@@ -4946,10 +4947,11 @@
       "categoryDetail": "Marketing / advertising services",
       "summary": "Home-based digital advertising business with subscription-cycle advertisers, an equipment package and access to national accounts. Also offers social media, traditional advertising and SEO. Can be owner-operated or semi-passive.",
       "createdDate": "2026-11-02",
-      "updatedDate": "2026-11-23",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
-        "https://canada.businessesforsale.com/canadian/fully-turnkey-digital-advertising-marketing-company-in-edmonton.aspx"
+        "https://canada.businessesforsale.com/canadian/fully-turnkey-digital-advertising-marketing-company-in-edmonton.aspx",
+        "https://canada.businessesforsale.com/canadian/turnkey-digital-advertising-and-marketing-firm.aspx"
       ],
       "listingDomainUrls": [
         "https://canada.businessesforsale.com"
@@ -4957,11 +4959,11 @@
       "listingSiteNames": [
         "BusinessesForSale.com"
       ],
-      "askingCAD": 189000,
-      "grossRevenueCAD": 240000,
-      "grossRevenueLowCAD": 240000,
-      "grossRevenueHighCAD": 240000,
-      "cashFlowSdeCAD": 124770,
+      "askingCAD": 211450,
+      "grossRevenueCAD": 268560,
+      "grossRevenueLowCAD": 268560,
+      "grossRevenueHighCAD": 268560,
+      "cashFlowSdeCAD": 144800,
       "established": "2019",
       "location": "Edmonton, AB (home-based)",
       "brokerAgentInfo": "Fitchell Brokerage (BFS listing ID 4018632, seller ref JFR22)",
@@ -4979,7 +4981,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Home-based",
       "clientOrContractNotes": "Advertisers placed on subscription cycles; repeat business-to-business customer base.",
-      "dataNotes": "From BFS listing 4018632 (tagged New). Third-party financing available. Listing claims 60%+ net profitability; not verified. | 2026-11-23: Delisted — BusinessesForSale fully-turnkey-digital-advertising-marketing-company-in-edmonton.aspx returns 404 (only listing URL).",
+      "dataNotes": "From BFS listing 4018632 (tagged New). Third-party financing available. Listing claims 60%+ net profitability; not verified. | 2026-11-23: Delisted — BusinessesForSale fully-turnkey-digital-advertising-marketing-company-in-edmonton.aspx returns 404 (only listing URL). | 2026-12-14: restored to Listed — relisted on BusinessesForSale as turnkey-digital-advertising-and-marketing-firm.aspx (listing ID 4024883, seller ref jf24, listed by David Fretty): same home-based Edmonton digital advertising & marketing company, est. 2019, 4 F/T employees, subscription advertisers, 60%+ net profitability claim. New page shows asking $211,450 (was $189,000), revenue $268,560 (was $240,000) and cash flow $144,800 (was $124,770); figures updated to the current listing.",
       "sellingReason": null
     },
     {
@@ -5118,8 +5120,8 @@
       "categoryDetail": "Automotive / powersports salvage parts & repair",
       "summary": "Edmonton-based motor sports parts and service business with customers across North America, established in 1996. Specializes in used salvage parts, new aftermarket parts and repair. Sale includes hundreds of snowmobiles, ATVs and motorcycles in a half-acre yard, about 5,500 sq ft more of new and used parts, shop equipment (compressor, air-over-hydraulic tables, balancers, tire machine, parts washer) and racking.",
       "createdDate": "2026-10-19",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/198-000-00/1742786875",
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/198-000-00/1746863547"
@@ -5152,7 +5154,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1742786875 (posted 2026-08-30). No revenue or cash flow given. Lease/property terms not stated. '5500 square feet more of new and used parts' is the seller's wording. | 2026-11-02: Delisted — Kijiji ad 1742786875 status EXPIRED. | 2026-11-30: Relisted — new Kijiji ad 1746863547 ACTIVE at $198,000 (same business/assets; previous ad 1742786875 had expired). Sale still excludes the business name, location/building, and some tools. Contact Clarence 780-708-4929; do not contact the business. | 2026-12-07: set Delisted — Both Kijiji ads (1742786875 and 1746863547) expired/removed or 404",
+      "dataNotes": "Kijiji ad 1742786875 (posted 2026-08-30). No revenue or cash flow given. Lease/property terms not stated. '5500 square feet more of new and used parts' is the seller's wording. | 2026-11-02: Delisted — Kijiji ad 1742786875 status EXPIRED. | 2026-11-30: Relisted — new Kijiji ad 1746863547 ACTIVE at $198,000 (same business/assets; previous ad 1742786875 had expired). Sale still excludes the business name, location/building, and some tools. Contact Clarence 780-708-4929; do not contact the business. | 2026-12-07: set Delisted — Both Kijiji ads (1742786875 and 1746863547) expired/removed or 404 | 2026-12-14: restored to Listed — Kijiji ad 1746863547 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": "Owner wants to retire."
     },
     {
@@ -5287,8 +5289,8 @@
       "categoryDetail": "Food / full-service restaurant",
       "summary": "Renovated downtown restaurant (high-end interior finished about two years ago) operating as a modern Asian bistro with Hong Kong-inspired and fusion cuisine. About 2,800 sq. ft. with 65+ seats, a private dining room, free parking, and a fully equipped kitchen. The listing cites attractive lease terms and reasonable rent.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-10-05",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/29997182/edmonton"
       ],
@@ -5320,7 +5322,7 @@
       "saleType": "Business sale (turnkey; concept may change)",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® A2326914. 90 days on Realtor.ca. Distinct from existing Downtown Chinatown restaurant (CAD 159k) and downtown Pizza Italian (CAD 179.9k).",
+      "dataNotes": "Realtor.ca MLS® A2326914. 90 days on Realtor.ca. Distinct from existing Downtown Chinatown restaurant (CAD 159k) and downtown Pizza Italian (CAD 179.9k). | 2026-12-14: Delisted — MLS A2326914 shows 'STATUS: Off Market' on the Team Shillington Pillar 9 mirror; AlbertaSell detail page for Realtor.ca 29997182 says 'Property unavailable'; MaxWell pwmls A2326914 Listing Not Found. Realtor.ca itself 403.",
       "sellingReason": null
     },
     {
@@ -5371,7 +5373,7 @@
       "categoryDetail": "Food / restaurant",
       "summary": "About 1,050 sq. ft. restaurant with 10 tables (30 seats) in a busy area with a large parking lot, low rent, and favourable lease terms. Fully equipped kitchen: 14-ft hood, make-up air, 6-burner range, griddle, char broiler, two fryers, a Rational combi oven, refrigeration, and a dishwasher. All appliances are under 1 year old. The business has operated about 7 months. The chef may stay, or training can be provided. NDA required.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-10-05",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30074104/edmonton"
@@ -5382,7 +5384,7 @@
       "listingSiteNames": [
         "Realtor.ca"
       ],
-      "askingCAD": 199000,
+      "askingCAD": 179900,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -5404,7 +5406,7 @@
       "saleType": "Business sale (turnkey)",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® A2331488. Photos virtually altered to protect identity. No financials published; NDA required.",
+      "dataNotes": "Realtor.ca MLS® A2331488. Photos virtually altered to protect identity. No financials published; NDA required. | 2026-12-14: MaxWell pwmls A2331488 Status Active at $179,900, marked Price Reduced (was $199,000); confirmed on Team Shillington mirror.",
       "sellingReason": null
     },
     {
@@ -5413,11 +5415,13 @@
       "categoryDetail": "Food / bubble tea & restaurant franchise",
       "summary": "Established Macao Imperial Tea franchise in a vibrant neighbourhood strip mall. Fully operational with all equipment included. Attractive lease with a renewal option. 1,282 sq. ft.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30018521/address-not-available-edmonton",
-        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/address-not-available-edmonton-alberta/1740470046"
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/address-not-available-edmonton-alberta/1740470046",
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/address-not-available-edmonton-alberta/1747305197",
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/3444-99-street-nw-edmonton-alberta/1747347153"
       ],
       "listingDomainUrls": [
         "https://www.realtor.ca",
@@ -5449,7 +5453,7 @@
       "saleType": "Franchise resale",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® 45216318 (EREB). No financials published. | 2026-10-19: Same listing syndicated to Kijiji from REALTOR.ca (MLS 45216318, realtor.ca/real-estate/30018521); still $199,900, bumped 2026-10-10. | 2026-12-07: set Delisted — Kijiji ad expired/removed; not present in AlbertaSell DDF; realtor.ca blocked",
+      "dataNotes": "Realtor.ca MLS® 45216318 (EREB). No financials published. | 2026-10-19: Same listing syndicated to Kijiji from REALTOR.ca (MLS 45216318, realtor.ca/real-estate/30018521); still $199,900, bumped 2026-10-10. | 2026-12-07: set Delisted — Kijiji ad expired/removed; not present in AlbertaSell DDF; realtor.ca blocked | 2026-12-14: restored to Listed — official MaxWell IDX MLS 45216318 Status Active at $199,900; AlbertaSell detail page for Realtor.ca 30018521 available at $199,900. New Kijiji DDF ads 1747305197 (posted 2026-12-10) and 1747347153 (posted 2026-12-11, titled '3444 99 Street NW') carry the same Macao Imperial Tea text at $199,900.",
       "sellingReason": null
     },
     {
@@ -5677,8 +5681,8 @@
       "categoryDetail": "Food / fast food franchise",
       "summary": "Cash-flowing fast food franchise; sales $425,751; SDE $92,858. Rent ~$4,700/mo all-in. Brand disclosed after NDA. Est. 2021.",
       "createdDate": "2026-09-20",
-      "updatedDate": "2026-10-05",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://canada.businessesforsale.com/canadian/edmonton-easy-to-run-fast-food-franchise.aspx",
         "https://canada.businessesforsale.com/canadian/cash-flowing-edmonton-fast-food-franchise-location.aspx"
@@ -5711,7 +5715,7 @@
       "saleType": "Franchise resale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: BusinessesForSale Canada. | 2026-10-03 check: BusinessesForSale says the listing is no longer available. | Link check 2026-10-03: page gone/removed (Business Finder). | 2026-10-05: Relisted on BFS under a new URL (ID-based page \"Cash Flowing Edmonton Fast Food Franchise Location\") with the same $200,000 ask, $425,751 sales and $92,858 SDE (Top Shelf Franchising). Old URL is 404. Recommend setting it back to Listed. The new page gives est. 2020 (record says 2021) and a selling reason of \"Inquire for more details\". | 2026-10-19: dead URL(s) https://canada.businessesforsale.com/canadian/edmonton-easy-to-run-fast-food-franchise.aspx; still active elsewhere | 2026-10-26: Old BFS URL still 404; cash-flowing-edmonton-fast-food-franchise-location.aspx still live at $200,000. | 2026-10-26: Still Listed via second URL. | 2026-10-26: dead URL(s) https://canada.businessesforsale.com/canadian/edmonton-easy-to-run-fast-food-franchise.aspx; still active elsewhere | 2026-11-02: old BFS URL 404; second BFS URL (cash-flowing-edmonton-fast-food-franchise-location) still live.",
+      "dataNotes": "Imported from site scan 2026-09-20T00:00:00-06:00; source site: BusinessesForSale Canada. | 2026-10-03 check: BusinessesForSale says the listing is no longer available. | Link check 2026-10-03: page gone/removed (Business Finder). | 2026-10-05: Relisted on BFS under a new URL (ID-based page \"Cash Flowing Edmonton Fast Food Franchise Location\") with the same $200,000 ask, $425,751 sales and $92,858 SDE (Top Shelf Franchising). Old URL is 404. Recommend setting it back to Listed. The new page gives est. 2020 (record says 2021) and a selling reason of \"Inquire for more details\". | 2026-10-19: dead URL(s) https://canada.businessesforsale.com/canadian/edmonton-easy-to-run-fast-food-franchise.aspx; still active elsewhere | 2026-10-26: Old BFS URL still 404; cash-flowing-edmonton-fast-food-franchise-location.aspx still live at $200,000. | 2026-10-26: Still Listed via second URL. | 2026-10-26: dead URL(s) https://canada.businessesforsale.com/canadian/edmonton-easy-to-run-fast-food-franchise.aspx; still active elsewhere | 2026-11-02: old BFS URL 404; second BFS URL (cash-flowing-edmonton-fast-food-franchise-location) still live. | 2026-12-14: Delisted — both BusinessesForSale URLs (edmonton-easy-to-run-fast-food-franchise.aspx and cash-flowing-edmonton-fast-food-franchise-location.aspx) return 404 / 'no longer available'; not found elsewhere in this week's searches.",
       "sellingReason": "Owner moving back to India"
     },
     {
@@ -6020,10 +6024,11 @@
       "categoryDetail": "Restaurant / quick-service franchise",
       "summary": "Low-cost-of-entry burrito franchise location in West Edmonton, opened 2023. Last year's sales $515,298 with $51,840 SDE; manager salary could be replaced by an owner-operator (required by franchisor). Long-term lease.",
       "createdDate": "2026-10-26",
-      "updatedDate": "2026-10-26",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
-        "https://canada.businessesforsale.com/canadian/existing-west-edmonton-burrito-franchise-location.aspx"
+        "https://canada.businessesforsale.com/canadian/existing-west-edmonton-burrito-franchise-location.aspx",
+        "https://canada.businessesforsale.com/canadian/existing-west-edmonton-food-franchise-location.aspx"
       ],
       "listingDomainUrls": [
         "https://canada.businessesforsale.com"
@@ -6053,7 +6058,7 @@
       "saleType": "Franchise resale",
       "propertyArrangement": "Leased",
       "clientOrContractNotes": null,
-      "dataNotes": "2026-10-26 good-a: Brand not named. Financing assistance available; ~$100k cash down needed. Not the same as i=162 (downtown 104 Ave) or the Brintnell barBURRITO.",
+      "dataNotes": "2026-10-26 good-a: Brand not named. Financing assistance available; ~$100k cash down needed. Not the same as i=162 (downtown 104 Ave) or the Brintnell barBURRITO. | 2026-12-14: BusinessesForSale listing ID 4013213 renamed to 'Existing West Edmonton Food Franchise Location' (existing-west-edmonton-food-franchise-location.aspx); old burrito URL redirects to it. Still $219,000, revenue $515,298, SDE $51,840. New URL added.",
       "sellingReason": null
     },
     {
@@ -6272,8 +6277,8 @@
       "categoryDetail": "Food / Chinese restaurant with lounge (VLTs)",
       "summary": "Operating Chinese restaurant with 8 VLTs in the lounge. Dining room seats 150+ plus a private party room. Full kitchen with walk-in cooler and freezer, plenty of parking. Reasonable rent to Aug 2029 plus a 5-year renewal option.",
       "createdDate": "2026-10-26",
-      "updatedDate": "2026-10-26",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30440800/sherwood-park"
       ],
@@ -6305,7 +6310,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca, listed about 2026-10-24 (\"2 days ago\" on 2026-10-26). Property type Hospitality. No revenue/SDE published.",
+      "dataNotes": "Realtor.ca, listed about 2026-10-24 (\"2 days ago\" on 2026-10-26). Property type Hospitality. No revenue/SDE published. | 2026-12-14: Delisted — MLS 45849514: MaxWell listing-ereb/45849514 Listing Not Found; C21 Bravo page 410; AlbertaSell detail page for Realtor.ca 30440800 says 'Property unavailable'; absent from AlbertaSell /api/listings and MaxWell IDX cards. Realtor.ca itself 403; search snippets still show the listing but appear stale (cached).",
       "sellingReason": null
     },
     {
@@ -6893,8 +6898,8 @@
       "categoryDetail": "Food / restaurant",
       "summary": "Turnkey restaurant in South Edmonton (Ellerslie/Ellwood) with strong brand recognition and loyal clientele. The business uses a fully equipped 1,416 sq. ft. main floor, with an optional 500 sq. ft. second floor for office use. Full financials available after an NDA.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30277817/2912-ellwood-dr-sw-edmonton",
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/2912-ellwood-dr-sw-edmonton-alberta/1743528680"
@@ -6929,7 +6934,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "Realtor.ca MLS® 45618975 (EREB). Card total 1,916 sf includes optional 2nd floor. Financials under NDA. | 2026-10-26: Also on Kijiji as a DDF ad (1743528680, posted 2026-09-16), still $240,000 (MLS 45618975). | 2026-10-26: Kijiji DDF URL added; ask unchanged. | 2026-11-16: Kijiji DDF ad 1743528680 now displays $939,000, but MaxWell/MLS 45618975 and this record still show $240,000. Ask left at $240,000 pending a verified MLS change. | 2026-12-07: set Delisted — Kijiji ad expired/removed; not present in AlbertaSell DDF; realtor.ca blocked",
+      "dataNotes": "Realtor.ca MLS® 45618975 (EREB). Card total 1,916 sf includes optional 2nd floor. Financials under NDA. | 2026-10-26: Also on Kijiji as a DDF ad (1743528680, posted 2026-09-16), still $240,000 (MLS 45618975). | 2026-10-26: Kijiji DDF URL added; ask unchanged. | 2026-11-16: Kijiji DDF ad 1743528680 now displays $939,000, but MaxWell/MLS 45618975 and this record still show $240,000. Ask left at $240,000 pending a verified MLS change. | 2026-12-07: set Delisted — Kijiji ad expired/removed; not present in AlbertaSell DDF; realtor.ca blocked | 2026-12-14: restored to Listed — official MaxWell IDX MLS 45618975 Status Active at $240,000; AlbertaSell detail page for Realtor.ca 30277817 available at $240,000; Kijiji DDF ad 1743528680 ACTIVE (Kijiji displays $939,000, treated as a display error; askingCAD kept at $240,000).",
       "sellingReason": null
     },
     {
@@ -6980,7 +6985,7 @@
       "categoryDetail": "Food / burger QSR",
       "summary": "High-quality turnkey burger QSR premises asset sale in Edmonton with drive-thru. Concept change possible with landlord approval.",
       "createdDate": "2026-09-28",
-      "updatedDate": "2026-12-07",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/asset-sale-burger-restaurant-for-sale-edmonton/1742799264",
@@ -7016,7 +7021,7 @@
       "saleType": "Asset sale",
       "propertyArrangement": "Drive-thru location; landlord approval needed for concept change",
       "clientOrContractNotes": null,
-      "dataNotes": "Exact address, revenue and SDE not on public Kijiji ad. | 2026-10-19: Kijiji price field dropped from $290,000 to $249,000 (same ad; checked 2026-10-19). | 2026-10-26: DealStream mirror (listed Sep 9, 2026, still live) shows the same burger QSR drive-thru asset sale at CAD 290,000 (US$206,928), broker-represented. Kijiji dropped to $249,000 on 2026-10-19; DealStream not yet updated. askingCAD unchanged at $249,000. | 2026-10-26: DealStream mirror, same asset sale; still shows the older $290k. | 2026-11-02: Kijiji ad 1742799264 now EXPIRED; DealStream mirror (dz3tr6) could not be checked (DataDome 403), so status left Listed — Delist next run if DealStream confirms gone. | 2026-12-07: Kijiji ad no longer available; DealStream listing URL blocked (403). Status left Listed because DealStream could not be confirmed gone.",
+      "dataNotes": "Exact address, revenue and SDE not on public Kijiji ad. | 2026-10-19: Kijiji price field dropped from $290,000 to $249,000 (same ad; checked 2026-10-19). | 2026-10-26: DealStream mirror (listed Sep 9, 2026, still live) shows the same burger QSR drive-thru asset sale at CAD 290,000 (US$206,928), broker-represented. Kijiji dropped to $249,000 on 2026-10-19; DealStream not yet updated. askingCAD unchanged at $249,000. | 2026-10-26: DealStream mirror, same asset sale; still shows the older $290k. | 2026-11-02: Kijiji ad 1742799264 now EXPIRED; DealStream mirror (dz3tr6) could not be checked (DataDome 403), so status left Listed — Delist next run if DealStream confirms gone. | 2026-12-07: Kijiji ad no longer available; DealStream listing URL blocked (403). Status left Listed because DealStream could not be confirmed gone. | 2026-12-14: status re-check incomplete, left Listed — Kijiji ad 1742799264 EXPIRED ('No Longer Available'); DealStream URL blocked (403); a search snippet for 'Asset Sale - Burger Restaurant' at $290,000 CAD could not be verified.",
       "sellingReason": null
     },
     {
@@ -7799,8 +7804,8 @@
       "categoryDetail": "Food / pizza & fried chicken quick-service",
       "summary": "Turnkey pizza and fried chicken restaurant in a busy, visible commercial location with a steady customer base and a fully equipped commercial kitchen. Keep the concept or convert. Training provided; immediate possession.",
       "createdDate": "2026-10-19",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/fast-food-for-sale/1744822865"
       ],
@@ -7810,7 +7815,7 @@
       "listingSiteNames": [
         "Kijiji"
       ],
-      "askingCAD": 265000,
+      "askingCAD": 215000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -7832,7 +7837,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1744822865 (posted 2026-10-14). Ad location '97th Street Northwest' looks like the poster's office address, not the restaurant. The same poster lists a pizza/donair/pasta restaurant at $315k (over cap). No financials. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/fast-food-for-sale/1744822865 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1744822865 (posted 2026-10-14). Ad location '97th Street Northwest' looks like the poster's office address, not the restaurant. The same poster lists a pizza/donair/pasta restaurant at $315k (over cap). No financials. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/fast-food-for-sale/1744822865 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1744822865 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text. Asking price on the live ad is $215,000 (was $265,000); askingCAD updated.",
       "sellingReason": null
     },
     {
@@ -7932,8 +7937,8 @@
       "categoryDetail": "Services / dry cleaning",
       "summary": "Turnkey dry cleaning shop (~976 SF) operating 10+ years with loyal clientele. Listing cites long remaining lease term, minimum overhead, positive cash flow/net profit, and rent about CAD 4,500/month including water. Equipment/setup included for day-one operation. Exact street address not published on Realtor.ca card.",
       "createdDate": "2026-09-28",
-      "updatedDate": "2026-09-28",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.realtor.ca/real-estate/30299133/edmonton"
       ],
@@ -7965,7 +7970,7 @@
       "saleType": "Business / asset sale (turnkey dry cleaning)",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": null,
-      "dataNotes": "MLS® #A2346220. Net profit/cash flow claimed but no numeric SDE published on public description — left null. Not in existing-index.",
+      "dataNotes": "MLS® #A2346220. Net profit/cash flow claimed but no numeric SDE published on public description — left null. Not in existing-index. | 2026-12-14: Delisted — MLS A2346220: MaxWell listing-pwmls/a2346220 Listing Not Found; peaceproperty.ca and gregkennedyandassociates 404; Arun Rahul Group 404; AlbertaSell detail page for Realtor.ca 30299133 says 'Property unavailable'; absent from AlbertaSell /api/listings and MaxWell IDX cards. Realtor.ca itself 403; search snippets still show the listing but appear stale (cached).",
       "sellingReason": null
     },
     {
@@ -8552,8 +8557,8 @@
       "categoryDetail": "Food / pizza restaurant",
       "summary": "Well-established pizza business in Chappelle (SW Edmonton), approximately 1,200 sq ft with a functional setup. Business only for sale. Listing asks not to approach staff; contact listing agent for details.",
       "createdDate": "2026-10-19",
-      "updatedDate": "2026-11-16",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://riverside.maxwellrealty.ca/listing-ereb/45551847-chappelle-way-sw-edmonton-ab-t6w-1a6/",
         "https://www.maxwellrealty.ca/listing-ereb/45551847-chappelle-way-sw-edmonton-ab-t6w-1a6/"
@@ -8587,7 +8592,7 @@
       "saleType": "Business sale only",
       "propertyArrangement": "Leased premises; real estate not included",
       "clientOrContractNotes": "Please do not approach staff.",
-      "dataNotes": "MLS® 45551847 (EREB). Listed Sep 1, 2026; Active; also shown on Realtor.ca Chappelle commercial directory at CAD 300k as of 2026-10-19. Under $301k cap. No revenue/SDE published. | 2026-11-16: Delisted — MaxWell IDX MLS 45551847 Listing Not Found on both MaxWell URLs (only listing URLs).",
+      "dataNotes": "MLS® 45551847 (EREB). Listed Sep 1, 2026; Active; also shown on Realtor.ca Chappelle commercial directory at CAD 300k as of 2026-10-19. Under $301k cap. No revenue/SDE published. | 2026-11-16: Delisted — MaxWell IDX MLS 45551847 Listing Not Found on both MaxWell URLs (only listing URLs). | 2026-12-14: restored to Listed — official MaxWell IDX MLS 45551847 Status Active at $300,000 and present in the MaxWell IDX business cards.",
       "sellingReason": null
     },
     {
@@ -8764,8 +8769,8 @@
       "categoryDetail": "Childcare / daycare",
       "summary": "Successful daycare business for sale in Stony Plain, Alberta. Serious enquiries only. Details from the agent.",
       "createdDate": "2026-10-26",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/daycare-business-for-sale/1745132028"
       ],
@@ -8797,7 +8802,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745132028 (posted 2026-10-21). No price, financials, licensed capacity or lease details, so under-cap status is unconfirmed. Kept as an unpriced lead. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/daycare-business-for-sale/1745132028 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745132028 (posted 2026-10-21). No price, financials, licensed capacity or lease details, so under-cap status is unconfirmed. Kept as an unpriced lead. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/daycare-business-for-sale/1745132028 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745132028 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -8932,8 +8937,8 @@
       "categoryDetail": "Healthcare / pharmacy",
       "summary": "Established independent community pharmacy offering prescription dispensing, medication management, vaccinations, compounding and pharmacist-led services. It sits inside a medical clinic anchored by two full-time physicians, which brings steady referrals and prescription activity. Loyal recurring customers, experienced staff and established systems. The owner will help with the transition.",
       "createdDate": "2026-10-26",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/pharmacy-for-sale/1744618914",
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/pharmacy-for-sale/1745922916"
@@ -8966,7 +8971,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Located within a medical clinic (lease terms not stated)",
       "clientOrContractNotes": "Steady patient referrals from the two full-time physicians in the host clinic; compounding adds revenue.",
-      "dataNotes": "Kijiji ad 1744618914 (posted 2026-10-10). No price or financials, so under-cap status is unconfirmed. Distinct from i178 (medical clinic with built-out pharmacy space, 1 FT + 1 PT physician, sold with real estate) and i180 (St. Albert retail pharmacy). | 2026-11-09: Delisted — Kijiji ad 1744618914 redirected as removed (only listing URL) | 2026-11-16: restored Listed — new Kijiji ad 1745922916 (Pharmacy For Sale, Edmonton T5G 2X4, posted 2026-11-08, ACTIVE) matches the delisted ad 1744618914 (pharmacy inside clinic with two full-time physicians; owner relocating); still no ask. | 2026-11-16: EVCOR 'Project Commodore' (established Edmonton pharmacy, just under $1M revenue, ~17,000 prescriptions/year, extra space suitable for a medical clinic; ask not specified) may be the same store, but that is unconfirmed, so financials were not copied. See https://www.evcor.com/opportunities/. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/pharmacy-for-sale/1744618914 (Kijiji page says ad expired/removed); https://www.kijiji.ca/v-buy-sell-other/edmonton/pharmacy-for-sale/1745922916 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1744618914 (posted 2026-10-10). No price or financials, so under-cap status is unconfirmed. Distinct from i178 (medical clinic with built-out pharmacy space, 1 FT + 1 PT physician, sold with real estate) and i180 (St. Albert retail pharmacy). | 2026-11-09: Delisted — Kijiji ad 1744618914 redirected as removed (only listing URL) | 2026-11-16: restored Listed — new Kijiji ad 1745922916 (Pharmacy For Sale, Edmonton T5G 2X4, posted 2026-11-08, ACTIVE) matches the delisted ad 1744618914 (pharmacy inside clinic with two full-time physicians; owner relocating); still no ask. | 2026-11-16: EVCOR 'Project Commodore' (established Edmonton pharmacy, just under $1M revenue, ~17,000 prescriptions/year, extra space suitable for a medical clinic; ask not specified) may be the same store, but that is unconfirmed, so financials were not copied. See https://www.evcor.com/opportunities/. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/pharmacy-for-sale/1744618914 (Kijiji page says ad expired/removed); https://www.kijiji.ca/v-buy-sell-other/edmonton/pharmacy-for-sale/1745922916 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745922916 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": "Ownership is pursuing a relocation opportunity."
     },
     {
@@ -8975,8 +8980,8 @@
       "categoryDetail": "Automotive / used car dealership",
       "summary": "Established ~5-year licensed used-car dealership business and secure vehicle yard; website included; approximately 10 vehicles and trucks included. Turnkey.",
       "createdDate": "2026-10-05",
-      "updatedDate": "2026-11-09",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/a-5-years-old-used-car-lot-for-sale/1743073114"
       ],
@@ -9008,7 +9013,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Price not published (contact). Inventory/financial details on request. Verify that ask is under $301k. | 2026-11-09: Delisted — Kijiji ad status EXPIRED (only listing URL)",
+      "dataNotes": "Price not published (contact). Inventory/financial details on request. Verify that ask is under $301k. | 2026-11-09: Delisted — Kijiji ad status EXPIRED (only listing URL) | 2026-12-14: restored to Listed — Kijiji ad 1743073114 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -9191,8 +9196,8 @@
       "categoryDetail": "Food / food trailer & event catering",
       "summary": "Complete food-trailer business after 8 seasons: 7 years of event contacts and a booked calendar, an AHS-certified trailer with a NIECO BroilVection charbroiler (120 burgers/hour), 2 FryMaster fryers, fridges and freezers, fire suppression, 2 Honda EU7000is generators, POS iPads, plus the proven menu, recipes, supplier contacts, website, social media and brand. Full training and transition. NDA and proof of funds required.",
       "createdDate": "2026-10-19",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/high-volume-food-trailer-business-for-sale-edmonton-and-area/1745020659"
       ],
@@ -9224,7 +9229,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Mobile trailer; no fixed premises",
       "clientOrContractNotes": "Established relationships with event organizers and corporate clients; booked event calendar transfers.",
-      "dataNotes": "Kijiji owner ad 1745020659 (posted 2026-10-19). No asking price published, and web search found none. Under-cap status unconfirmed. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/high-volume-food-trailer-business-for-sale-edmonton-and-area/1745020659 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji owner ad 1745020659 (posted 2026-10-19). No asking price published, and web search found none. Under-cap status unconfirmed. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/high-volume-food-trailer-business-for-sale-edmonton-and-area/1745020659 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745020659 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -9317,8 +9322,8 @@
       "categoryDetail": "Retail / gifts & household goods",
       "summary": "Large store in North Side (Golden Rose) selling accessories, household items and gifts incl. kitchenware, hookahs, fish tanks and decorations, pots, wall art and crystal items. Large additional inventory in a second storage room; security cameras throughout. Owner-posted Kijiji ad, asking $190,000.",
       "createdDate": "2026-11-09",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/business-for-sale/1745757990"
       ],
@@ -9350,7 +9355,7 @@
       "saleType": "Business sale (owner)",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745757990, ACTIVE, activated 2026-11-05. No revenue/SDE/lease stated. Inventory value not stated. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/business-for-sale/1745757990 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745757990, ACTIVE, activated 2026-11-05. No revenue/SDE/lease stated. Inventory value not stated. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/business-for-sale/1745757990 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745757990 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": "Selling due to travel"
     },
     {
@@ -9359,8 +9364,8 @@
       "categoryDetail": "Automotive services / mobile detailing",
       "summary": "Turnkey auto detailing & exterior care business: mobile detailing van, access to a fully equipped rental garage, 500+ client records and repeat customers, ~ $35,000 of equipment, one contract-basis employee, licensed and insured; training offered. Advertised as a 'stress sale'.",
       "createdDate": "2026-11-09",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/auto-detailing-care-business-for-sale/1745865735"
       ],
@@ -9370,7 +9375,7 @@
       "listingSiteNames": [
         "Kijiji"
       ],
-      "askingCAD": 67000,
+      "askingCAD": 59000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -9392,7 +9397,7 @@
       "saleType": "Business sale (owner)",
       "propertyArrangement": null,
       "clientOrContractNotes": "500+ client records; 1 contract employee included",
-      "dataNotes": "Kijiji ad 1745865735, ACTIVE, activated 2026-11-07. Equipment value approx $35,000 per ad. Revenue/SDE not stated. Whether van is owned vs. included in the $35K not stated. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/auto-detailing-care-business-for-sale/1745865735 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745865735, ACTIVE, activated 2026-11-07. Equipment value approx $35,000 per ad. Revenue/SDE not stated. Whether van is owned vs. included in the $35K not stated. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/auto-detailing-care-business-for-sale/1745865735 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745865735 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text. Asking price on the live ad is $59,000 (was $67,000); askingCAD updated.",
       "sellingReason": "Due to other commitments (stress sale)"
     },
     {
@@ -9401,8 +9406,8 @@
       "categoryDetail": "Food & beverage / café",
       "summary": "Owner-posted 'E-2 turnkey business for sale' ad: 'everything runs on auto', 4.8 stars on Google, established product/branding; seller negotiable. Ad links www.texasteacafe.com. Little else disclosed.",
       "createdDate": "2026-11-09",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/e-2-turnkey-business-for-sale/1745108637"
       ],
@@ -9434,7 +9439,7 @@
       "saleType": "Business sale (owner)",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745108637, ACTIVE, activated 2026-10-21. Business type inferred from website URL in ad (texasteacafe.com); ad itself says only 'turnkey business'. Verify with seller. No financials/lease given. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/e-2-turnkey-business-for-sale/1745108637 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745108637, ACTIVE, activated 2026-10-21. Business type inferred from website URL in ad (texasteacafe.com); ad itself says only 'turnkey business'. Verify with seller. No financials/lease given. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/e-2-turnkey-business-for-sale/1745108637 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745108637 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -9485,8 +9490,8 @@
       "categoryDetail": "Retail / convenience & specialty grocery",
       "summary": "Established Jace-Jed Filipino and Oriental variety store, described as turnkey with loyal customer base and good foot traffic. 'Rush sale'.",
       "createdDate": "2026-11-09",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/rush-sale-convenience-store-great-location/1745695734"
       ],
@@ -9518,7 +9523,7 @@
       "saleType": "Business sale (owner)",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745695734, ACTIVE, activated 2026-11-03 (filed under commercial/office-space-for-sale). Whether inventory/lease included not stated; no financials. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/rush-sale-convenience-store-great-location/1745695734 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745695734, ACTIVE, activated 2026-11-03 (filed under commercial/office-space-for-sale). Whether inventory/lease included not stated; no financials. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/rush-sale-convenience-store-great-location/1745695734 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745695734 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -9527,8 +9532,8 @@
       "categoryDetail": "Restaurant",
       "summary": "Restaurant operating nine years in Leduc, 1,470 sq ft, 50 seats, full commercial kitchen with equipment in working order, lease $3,906/month incl. CAM, eligible to apply for a liquor licence; currently limited hours; may change cuisine except pizza.",
       "createdDate": "2026-11-09",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/leduc-restaurant-for-sale/1745737870"
       ],
@@ -9538,7 +9543,7 @@
       "listingSiteNames": [
         "Kijiji"
       ],
-      "askingCAD": 115000,
+      "askingCAD": 99000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -9560,7 +9565,7 @@
       "saleType": "Business sale (owner)",
       "propertyArrangement": "Lease",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745737870, ACTIVE, activated 2026-11-04. Cuisine and name not stated. Established year derived from 'past nine years'. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/leduc-restaurant-for-sale/1745737870 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745737870, ACTIVE, activated 2026-11-04. Cuisine and name not stated. Established year derived from 'past nine years'. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/leduc-restaurant-for-sale/1745737870 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745737870 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text. Asking price on the live ad is $99,000 (was $115,000); askingCAD updated.",
       "sellingReason": null
     },
     {
@@ -9569,8 +9574,8 @@
       "categoryDetail": "Personal services / barbershop",
       "summary": "Confidential asset sale of a turnkey barbershop in a fast-growing NE Edmonton community, built 2024 with high-end finish: 4 barber stations plus shampoo station, reception, retail wall, waiting area; sale includes furniture, fixtures, equipment and inventory. Leased ±994 SF; ~2 minutes to Anthony Henday. Name/location released under NDA.",
       "createdDate": "2026-11-09",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/0-confidential-street-edmonton-alberta/1745899742",
         "https://www.realtor.ca/real-estate/30490473/0-confidential-street-edmonton"
@@ -9583,7 +9588,7 @@
         "Kijiji",
         "Realtor.ca"
       ],
-      "askingCAD": 150000,
+      "askingCAD": 125000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -9605,7 +9610,7 @@
       "saleType": "Asset sale (GST extra if applicable)",
       "propertyArrangement": "Lease",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745899742, ACTIVE, activated 2026-11-08; mirrors Realtor.ca 30490473 (URL from ad link, not fetched). No revenue/SDE stated. | 2026-12-07: set Delisted — Kijiji ad expired/removed; not present in AlbertaSell DDF; realtor.ca blocked",
+      "dataNotes": "Kijiji ad 1745899742, ACTIVE, activated 2026-11-08; mirrors Realtor.ca 30490473 (URL from ad link, not fetched). No revenue/SDE stated. | 2026-12-07: set Delisted — Kijiji ad expired/removed; not present in AlbertaSell DDF; realtor.ca blocked | 2026-12-14: restored to Listed — Kijiji DDF ad 1745899742 ACTIVE; official MaxWell IDX MLS 45947809 Status Active at $125,000; AlbertaSell detail page for Realtor.ca 30490473 shows $125,000. Asking reduced from $150,000 to $125,000.",
       "sellingReason": null
     },
     {
@@ -9998,8 +10003,8 @@
       "categoryDetail": "Retail / business with property",
       "summary": "Business-with-property listing in the heart of Lamont: retail space with updated flooring, shelving and lighting, bathroom for staff/patrons, open upper level usable as retail/office/work area, rear parking and a single-car garage; across from a main street intersection. Listing says the current business is a thriving operation and the space suits an entrepreneur expanding into retail or continuing a legacy.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-16",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.maxwellrealty.ca/listing-ereb/43694301-50-avenue-lamont-ab-t0b-2r0/",
         "https://www.realtor.ca/real-estate/29199943/5028-50-avenue-lamont"
@@ -10034,7 +10039,7 @@
       "saleType": "Business with property",
       "propertyArrangement": "Real property included (Business with Property, built 1920; includes building and garage)",
       "clientOrContractNotes": null,
-      "dataNotes": "MaxWell page status Active, listed 2025-11-06 (ereb) / 2025-12-22 (AlbertaSell), 375 days on market at scan. Price $120,000. The business type, revenue and cash flow are not stated; the Realtor.ca key came from AlbertaSell and the page itself could not be fetched (403). Verify what operating business (if any) is included. | 2026-11-16: AlbertaSell/Realtor.ca key 29199943 also shows 1,444 sq ft and year built 1920. Business type still not stated on the public page.",
+      "dataNotes": "MaxWell page status Active, listed 2025-11-06 (ereb) / 2025-12-22 (AlbertaSell), 375 days on market at scan. Price $120,000. The business type, revenue and cash flow are not stated; the Realtor.ca key came from AlbertaSell and the page itself could not be fetched (403). Verify what operating business (if any) is included. | 2026-11-16: AlbertaSell/Realtor.ca key 29199943 also shows 1,444 sq ft and year built 1920. Business type still not stated on the public page. | 2026-12-14: Delisted — MLS 43694301: MaxWell listing-ereb/43694301 Listing Not Found (official and nidhikapoor hosts); gregkennedyandassociates 404; AlbertaSell detail page for Realtor.ca 29199943 says 'Property unavailable'; absent from AlbertaSell /api/listings and MaxWell IDX cards. Realtor.ca itself 403; search snippets still show the listing but appear stale (cached).",
       "sellingReason": null
     },
     {
@@ -10043,7 +10048,7 @@
       "categoryDetail": "Restaurant",
       "summary": "Well-established Japanese restaurant on Whyte Avenue: 1,550 sq ft, sushi bar, fully equipped commercial kitchen, max occupancy 25. Open six days a week 4 PM to 10 PM and run semi-absentee (owner works one day a week). Concept may be changed subject to landlord approval; seller provides training.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-16",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.maxwellrealty.ca/listing-pwmls/a2358194-10347-whyte-avenue-nw-edmonton-alberta-t6e-1z9/",
@@ -10057,7 +10062,7 @@
         "MaxWell Realty",
         "Realtor.ca"
       ],
-      "askingCAD": 119000,
+      "askingCAD": 99900,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -10079,7 +10084,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Commercial retail unit (lease terms not stated; concept change needs landlord approval)",
       "clientOrContractNotes": null,
-      "dataNotes": "MaxWell page status Active, listed 2026-11-12. Revenue and cash flow not published. Equipment: listing says fully equipped commercial kitchen and sushi bar (included-ness implied, not itemised).",
+      "dataNotes": "MaxWell page status Active, listed 2026-11-12. Revenue and cash flow not published. Equipment: listing says fully equipped commercial kitchen and sushi bar (included-ness implied, not itemised). | 2026-12-14: MaxWell pwmls A2358194 Status Active at $99,900 (was $119,000); AlbertaSell shows $99,900 as well.",
       "sellingReason": null
     },
     {
@@ -10088,8 +10093,8 @@
       "categoryDetail": "Healthcare / pharmacy",
       "summary": "Well-established pharmacy operating almost 10 years, located within a medical centre building with many specialists and heavy residential surroundings in Edmonton.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/new-pharmacy-for-sale-new-price/1745789958"
       ],
@@ -10121,7 +10126,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745789958 posted 2026-11-05 titled \"New Pharmacy for sale (NEW PRICE)\"; ask $240,000. Operating \"almost 10 years\". The drugstoresforsale.com detail page is JS-rendered and could not be read. Distinct from i=213 (pharmacy inside clinic, T5G 2X4) and i=205 (St. Albert $900k). | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/new-pharmacy-for-sale-new-price/1745789958 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745789958 posted 2026-11-05 titled \"New Pharmacy for sale (NEW PRICE)\"; ask $240,000. Operating \"almost 10 years\". The drugstoresforsale.com detail page is JS-rendered and could not be read. Distinct from i=213 (pharmacy inside clinic, T5G 2X4) and i=205 (St. Albert $900k). | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/new-pharmacy-for-sale-new-price/1745789958 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745789958 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10172,8 +10177,8 @@
       "categoryDetail": "Childcare / daycare",
       "summary": "Two operating daycares in northside Edmonton: Daycare 1 is 3,191 sq ft with capacity for 74 children; Daycare 2 is 2,173 sq ft with capacity for 50.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/2-operational-daycares-for-sale-in-northside-edmonton/1745697427"
       ],
@@ -10205,7 +10210,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745697427 posted 2026-11-03 (category commercial-for-sale). No price published, so under-cap status unconfirmed (two 50-74 seat daycares may exceed $301k). squareFootageSqFt is the sum of the two floor areas (3,191 + 2,173). Distinct from i=209 (daycare in Stony Plain). | 2026-11-16: Ad says northside Edmonton, but the Kijiji ad area is T6X (southeast Edmonton). Exact addresses not published. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/2-operational-daycares-for-sale-in-northside-edmonton/1745697427 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745697427 posted 2026-11-03 (category commercial-for-sale). No price published, so under-cap status unconfirmed (two 50-74 seat daycares may exceed $301k). squareFootageSqFt is the sum of the two floor areas (3,191 + 2,173). Distinct from i=209 (daycare in Stony Plain). | 2026-11-16: Ad says northside Edmonton, but the Kijiji ad area is T6X (southeast Edmonton). Exact addresses not published. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/2-operational-daycares-for-sale-in-northside-edmonton/1745697427 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745697427 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10214,8 +10219,8 @@
       "categoryDetail": "Restaurant / take-out",
       "summary": "About 1,100 sq ft fully equipped take-out restaurant with a full commercial kitchen, menu and POS systems in place; ad says it is ready for new signage and branding for a new or experienced operator. Vendor financing available.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space/edmonton/new-turnkey-take-out-restaurant-opportunity-lassard-area-edmo/1746044576"
       ],
@@ -10247,7 +10252,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746044576 posted 2026-11-11; ask $275,000, \"vendor financing available\". Reads partly as a fit-out/space opportunity rather than an operating going concern; revenue and cash flow not published; verify whether the restaurant is currently trading. Possible overlap with older Lessard-area records not checked beyond name/price. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space/edmonton/new-turnkey-take-out-restaurant-opportunity-lassard-area-edmo/1746044576 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1746044576 posted 2026-11-11; ask $275,000, \"vendor financing available\". Reads partly as a fit-out/space opportunity rather than an operating going concern; revenue and cash flow not published; verify whether the restaurant is currently trading. Possible overlap with older Lessard-area records not checked beyond name/price. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space/edmonton/new-turnkey-take-out-restaurant-opportunity-lassard-area-edmo/1746044576 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1746044576 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10256,8 +10261,8 @@
       "categoryDetail": "Salon / beauty",
       "summary": "Turnkey hair and beauty salon of about 900 sq ft in southwest Edmonton: modern interior, fully equipped styling and beauty areas, opportunity for station/space rental income; business name and branding available. Two purchase options: complete business acquisition or salon setup/equipment only, subject to lease approval.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/beautiful-high-end-stablished-hair-salon-for-sale/1745823568"
       ],
@@ -10289,7 +10294,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased unit (purchase subject to lease approval)",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745823568 posted 2026-11-06; no price published. Equipment and setup purchase option offered separately. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/beautiful-high-end-stablished-hair-salon-for-sale/1745823568 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745823568 posted 2026-11-06; no price published. Equipment and setup purchase option offered separately. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/beautiful-high-end-stablished-hair-salon-for-sale/1745823568 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745823568 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10298,8 +10303,8 @@
       "categoryDetail": "Spa / beauty & wellness",
       "summary": "Established 1,221 sq ft beauty and wellness spa (Leviospa Beauty Lounge): about $150,000 invested in leasehold improvements, multiple treatment rooms, spa equipment and furniture, about a year of skincare/lash/nail/spa supplies, existing staff, independent room renters generating rental income, brand/social media and training curriculums. Quick sale.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/quick-sale-established-beauty-wellness-medspa-in-edmonton/1745787071"
       ],
@@ -10331,7 +10336,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1745787071 posted 2026-11-05; \"Asking Price: $80,000 – Quick Sale\". Kijiji structured price field shows $80, text says $80,000. Revenue and cash flow not published. Distinct from i=208 (Stony Plain beauty business) and i=211 (Keswick day spa). Selling reason not stated. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/quick-sale-established-beauty-wellness-medspa-in-edmonton/1745787071 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1745787071 posted 2026-11-05; \"Asking Price: $80,000 – Quick Sale\". Kijiji structured price field shows $80, text says $80,000. Revenue and cash flow not published. Distinct from i=208 (Stony Plain beauty business) and i=211 (Keswick day spa). Selling reason not stated. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/quick-sale-established-beauty-wellness-medspa-in-edmonton/1745787071 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1745787071 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text. Kijiji displays $80, treated as a display error; askingCAD kept at $80,000.",
       "sellingReason": null
     },
     {
@@ -10340,8 +10345,8 @@
       "categoryDetail": "Transportation / trucking brokerage",
       "summary": "Trucking brokerage registered with US DOT and compliant for the last four years.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/business-for-sale-us-dot/1744771006"
       ],
@@ -10373,7 +10378,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1744771006 posted 2026-10-13, still ACTIVE at scan; ask $10,000; ad text is a single sentence with no financials. Small authority/shell-style business. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/business-for-sale-us-dot/1744771006 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1744771006 posted 2026-10-13, still ACTIVE at scan; ask $10,000; ad text is a single sentence with no financials. Small authority/shell-style business. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/business-for-sale-us-dot/1744771006 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1744771006 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10382,8 +10387,8 @@
       "categoryDetail": "Online marketplace / digital startup",
       "summary": "Newly launched, location-independent online marketplace (albaconnect.ca) connecting Alberta homeowners, contractors, property managers and businesses; intended revenue from paid listings, advertising, memberships and lead generation. Remote operation possible; no premises or inventory.",
       "createdDate": "2026-11-16",
-      "updatedDate": "2026-11-16",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://canada.businessesforsale.com/canadian/alberta-contractor-marketplace.aspx"
       ],
@@ -10415,7 +10420,7 @@
       "saleType": "Business sale (startup)",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "BFS listing ID 4023049; structured Asking Price field says \"On request\" but the description states $19,900 CAD. Newly launched startup with no stated revenue. Borderline as an operating-business resale; included because it is a one-off asset sale, not a franchisor ad.",
+      "dataNotes": "BFS listing ID 4023049; structured Asking Price field says \"On request\" but the description states $19,900 CAD. Newly launched startup with no stated revenue. Borderline as an operating-business resale; included because it is a one-off asset sale, not a franchisor ad. | 2026-12-14: Delisted — BusinessesForSale alberta-contractor-marketplace.aspx returns 404 / 'no longer available' (only listing URL).",
       "sellingReason": null
     },
     {
@@ -10468,8 +10473,8 @@
       "categoryDetail": "Retail / vape store",
       "summary": "Brand-new, fully set-up vape retail store in a busy west-Edmonton commercial plaza (gas station and liquor store next door). 5-year commercial lease plus two renewal options; takeover subject to landlord and other approvals. Inventory is extra, at cost.",
       "createdDate": "2026-11-23",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/vape-store-business-for-sale-edmonton/1746344306"
       ],
@@ -10479,7 +10484,7 @@
       "listingSiteNames": [
         "Kijiji"
       ],
-      "askingCAD": 30000,
+      "askingCAD": 25000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -10501,7 +10506,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased unit (5-year term + two renewal options; transfer subject to landlord approval)",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746344306 posted 2026-11-18, status ACTIVE. Description asking price is $30,000 CAD plus inventory at cost; the structured Kijiji price field shows $25,000. askingCAD set to $30,000 from the ad text. Brand-new / recently opened; no revenue or cash flow published. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/vape-store-business-for-sale-edmonton/1746344306 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1746344306 posted 2026-11-18, status ACTIVE. Description asking price is $30,000 CAD plus inventory at cost; the structured Kijiji price field shows $25,000. askingCAD set to $30,000 from the ad text. Brand-new / recently opened; no revenue or cash flow published. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-buy-sell-other/edmonton/vape-store-business-for-sale-edmonton/1746344306 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1746344306 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text. Asking price on the live ad is $25,000 (was $30,000); askingCAD updated.",
       "sellingReason": "Seller cites existing business commitments and a change in priorities, to focus on other operations."
     },
     {
@@ -10510,8 +10515,8 @@
       "categoryDetail": "Food / bubble tea & restaurant",
       "summary": "Turnkey bubble tea shop with a full commercial kitchen (hood, stove, refrigeration, griddle, grill, fryers) at 2435 17 St NW, in front of Elder Dr. Francis Whiskeyjack School and Meadows Recreation Centre. Dine-in, takeout, delivery and catering are operating (Uber, Skip, DoorDash, Healthy Hunger, Too Good To Go). Buyer may keep the current franchise/concept or convert (cafe, Asian fusion, poke, noodles, or other fast-casual). Equipment, furniture, POS, branding, recipes and training included.",
       "createdDate": "2026-11-23",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/bubble-tea-shop-restaurant-for-sale-turnkey-full-kitchen/1746419148"
       ],
@@ -10543,7 +10548,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746419148 posted 2026-11-19, status ACTIVE; price type CONTACT (no ask published). Distinct from the Parsons Rd / Ellerslie bubble tea shop delisted this week (BFS 404). Whether a franchise must be assumed is not confirmed — ad says open to continue the franchise or a new concept. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/bubble-tea-shop-restaurant-for-sale-turnkey-full-kitchen/1746419148 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1746419148 posted 2026-11-19, status ACTIVE; price type CONTACT (no ask published). Distinct from the Parsons Rd / Ellerslie bubble tea shop delisted this week (BFS 404). Whether a franchise must be assumed is not confirmed — ad says open to continue the franchise or a new concept. | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/bubble-tea-shop-restaurant-for-sale-turnkey-full-kitchen/1746419148 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1746419148 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10552,8 +10557,8 @@
       "categoryDetail": "Home services / knife sharpening",
       "summary": "Owner-operated home-based knife sharpening business that has been running more than nine years in Edmonton and area, sold fully equipped with an existing client list. The ad says equipment is worth over $10,000.",
       "createdDate": "2026-11-23",
-      "updatedDate": "2026-11-30",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/local-business-for-sale/1746443616"
       ],
@@ -10585,7 +10590,7 @@
       "saleType": "Business sale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746443616 posted 2026-11-20, status ACTIVE; no ask published. Ad claims equipment worth over $10,000 and a 'around 90%' profit margin; those figures are seller claims and are not stored as verified financials (equipmentFixturesValueCAD left null). | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/local-business-for-sale/1746443616 (Kijiji page says ad expired/removed)",
+      "dataNotes": "Kijiji ad 1746443616 posted 2026-11-20, status ACTIVE; no ask published. Ad claims equipment worth over $10,000 and a 'around 90%' profit margin; those figures are seller claims and are not stored as verified financials (equipmentFixturesValueCAD left null). | 2026-11-30: Delisted — confirmed gone: https://www.kijiji.ca/v-other-business-industrial/edmonton/local-business-for-sale/1746443616 (Kijiji page says ad expired/removed) | 2026-12-14: restored to Listed — Kijiji ad 1746443616 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10594,8 +10599,8 @@
       "categoryDetail": "Food / dessert café",
       "summary": "Fully equipped independent dessert café in Leduc (rolled ice cream, waffles, crepes, funnel cakes, milkshakes). Opened January 2025; currently closed. Asking reduced to $100,000 from $120,000. Seller says they originally invested almost $300,000. No franchise fees or royalties. Training available.",
       "createdDate": "2026-11-30",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/dessert-cafe-for-sale/1746724081"
       ],
@@ -10627,7 +10632,7 @@
       "saleType": "Business / asset sale",
       "propertyArrangement": "Existing café premises in Leduc (lease terms not published)",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746724081 posted 2026-11-26, status ACTIVE. Asking $100,000, reduced from $120,000 for a quick sale. Seller claims an original setup investment of almost $300,000; that figure is not entered as a financial field. No revenue or cash flow published. Currently closed. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed",
+      "dataNotes": "Kijiji ad 1746724081 posted 2026-11-26, status ACTIVE. Asking $100,000, reduced from $120,000 for a quick sale. Seller claims an original setup investment of almost $300,000; that figure is not entered as a financial field. No revenue or cash flow published. Currently closed. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed | 2026-12-14: restored to Listed — Kijiji ad 1746724081 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": "Currently closed due to franchise-related issues and disagreements between the partners."
     },
     {
@@ -10636,8 +10641,8 @@
       "categoryDetail": "Event studio / venue assets",
       "summary": "Asset sale of a furnished event studio in a historic Whyte Avenue building (Suite 201, 10309 Whyte Avenue NW). Includes tables and chairs (seating for 50), sound and cameras, kitchen/serving items, and the Suite 1894 name, website and domain. The ad says the new operator will build their own clientele and apply for their own business licence.",
       "createdDate": "2026-11-30",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/furnished-whyte-avenue-event-studio-for-sale-suite-1894/1746635660"
       ],
@@ -10669,7 +10674,7 @@
       "saleType": "Asset sale (venue setup and brand assets)",
       "propertyArrangement": "Leased premises (Suite 201); lease not included in the ask — buyer assumes the lease",
       "clientOrContractNotes": "Ad states the new operator will build their own clientele; existing customer base is not claimed.",
-      "dataNotes": "Kijiji ad 1746635660 posted 2026-11-24, status ACTIVE. Asking $24,900 CAD for venue assets. Website www.suite1894.com cited on the ad. Change-of-use documentation included per the ad. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed",
+      "dataNotes": "Kijiji ad 1746635660 posted 2026-11-24, status ACTIVE. Asking $24,900 CAD for venue assets. Website www.suite1894.com cited on the ad. Change-of-use documentation included per the ad. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed | 2026-12-14: restored to Listed — Kijiji ad 1746635660 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10678,8 +10683,8 @@
       "categoryDetail": "Retail / convenience store",
       "summary": "Convenience store in Edmonton's downtown core, described as a high-traffic location near schools, apartments and pedestrian traffic, with a secure lease, growing sales and a dedicated clientele. No financial figures published.",
       "createdDate": "2026-11-30",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-buy-sell-other/edmonton/convenience-store-for-sale/1746631093"
       ],
@@ -10711,7 +10716,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased premises (ad says secure lease; terms not published)",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746631093 posted 2026-11-24, status ACTIVE. Asking $189,600. Description is brief; no revenue, cash flow, size, or lease dollars published. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed",
+      "dataNotes": "Kijiji ad 1746631093 posted 2026-11-24, status ACTIVE. Asking $189,600. Description is brief; no revenue, cash flow, size, or lease dollars published. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed | 2026-12-14: restored to Listed — Kijiji ad 1746631093 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10720,8 +10725,8 @@
       "categoryDetail": "Retail / convenience store",
       "summary": "Convenience store on 66 Avenue NW that has been in business for a few years, described as being on a main road near apartments, LRT, transit and major developments, with growing sales. No financial figures published.",
       "createdDate": "2026-11-30",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/convenience-store-for-sale/1746625914"
       ],
@@ -10753,7 +10758,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Location described as a main-road storefront; lease terms not published",
       "clientOrContractNotes": null,
-      "dataNotes": "Kijiji ad 1746625914 posted 2026-11-24, status ACTIVE. Asking $80,000. No revenue, cash flow, size, or lease dollars published. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed",
+      "dataNotes": "Kijiji ad 1746625914 posted 2026-11-24, status ACTIVE. Asking $80,000. No revenue, cash flow, size, or lease dollars published. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed | 2026-12-14: restored to Listed — Kijiji ad 1746625914 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": null
     },
     {
@@ -10762,8 +10767,8 @@
       "categoryDetail": "Food / Chinese takeout",
       "summary": "Turnkey Chinese takeout on Whyte Avenue in the University area, 6 years in operation and still open. Kitchen includes a 12-ft Type 1 wok hood, 10x11 walk-in cooler, deep fryer and fridges; delivery accounts included. Rent $6,150/month including property tax and bin; utilities about $1,500. HVAC replaced in September 2026.",
       "createdDate": "2026-11-30",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Delisted",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/turnkey-chinese-takeout-on-whyte-ave-university-area-still-ope/1745669391"
       ],
@@ -10795,7 +10800,7 @@
       "saleType": "Business sale",
       "propertyArrangement": "Leased premises; seller will assist with a long-term lease",
       "clientOrContractNotes": "Ad says delivery accounts are included.",
-      "dataNotes": "Kijiji ad 1745669391 posted 2026-11-03, status still ACTIVE at this scan. Asking $129,900. No revenue or cash flow published. Not merged with the earlier Delisted Realtor.ca Chinese QSR on Whyte near 109 Street ($139,000, MLS A2331046) because the address, ask, and source differ and a match was not confirmed. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed",
+      "dataNotes": "Kijiji ad 1745669391 posted 2026-11-03, status still ACTIVE at this scan. Asking $129,900. No revenue or cash flow published. Not merged with the earlier Delisted Realtor.ca Chinese QSR on Whyte near 109 Street ($139,000, MLS A2331046) because the address, ask, and source differ and a match was not confirmed. | 2026-12-07: set Delisted — Kijiji-only ad expired/removed | 2026-12-14: restored to Listed — Kijiji ad 1745669391 is ACTIVE on the full ad page (Apollo status ACTIVE). The earlier Delisted decision relied on a truncated page fetch that matched template 'expired' text.",
       "sellingReason": "Returning to China."
     },
     {
@@ -10891,8 +10896,8 @@
       "categoryDetail": "Pizza franchise (Papa John's)",
       "summary": "Papa John's Pizza franchise resale in North Edmonton (postal T5B 2W4), asking $285,000 CAD. The location has operated in the same place for over 10 years and is described as fully equipped and operational. Further financials only after a signed NDA. Staff are not to be approached.",
       "createdDate": "2026-12-07",
-      "updatedDate": "2026-12-07",
-      "listingStatus": "Listed",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Delisted",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/papa-johns-pizza-location-in-edmonton/1747010205"
       ],
@@ -10924,7 +10929,7 @@
       "saleType": "Franchise resale",
       "propertyArrangement": null,
       "clientOrContractNotes": null,
-      "dataNotes": "2026-12-07: Kijiji ad 1747010205 posted 2026-12-03. Asking $285,000. No revenue or cash flow published; details after NDA.",
+      "dataNotes": "2026-12-07: Kijiji ad 1747010205 posted 2026-12-03. Asking $285,000. No revenue or cash flow published; details after NDA. | 2026-12-14: Delisted — Kijiji ad 1747010205 redirects to the Edmonton category page (ad removed; full page checked); only listing URL; not found elsewhere in this week's searches.",
       "sellingReason": null
     },
     {
@@ -10975,7 +10980,7 @@
       "categoryDetail": "RV rental company",
       "summary": "Owner-operated RV rental company in southwest Edmonton (3505 Checknita Pt SW, T6W 4W6), asking $185,000 CAD. In operation 7+ years. Sale includes all assets: seven RV units, a Tundra truck, tow hitches, portable generators, kitchen kits, propane tanks, website and client list with repeat customers. Described as good part-time extra income. Open to trades; NDA in effect.",
       "createdDate": "2026-12-07",
-      "updatedDate": "2026-12-07",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-other-business-industrial/edmonton/rv-rentals-business-for-sale/1746947285"
@@ -10986,7 +10991,7 @@
       "listingSiteNames": [
         "Kijiji"
       ],
-      "askingCAD": 185000,
+      "askingCAD": 165000,
       "grossRevenueCAD": null,
       "grossRevenueLowCAD": null,
       "grossRevenueHighCAD": null,
@@ -11008,7 +11013,7 @@
       "saleType": "Asset / business sale (seven RV units and support equipment included)",
       "propertyArrangement": "Home-based / residential address published on the ad",
       "clientOrContractNotes": "Website and client list with repeat customers included. NDA in effect.",
-      "dataNotes": "2026-12-07: Kijiji ad 1746947285 posted 2026-12-02. Asking $185,000. No revenue or cash flow figures published. Contact number 825-333-1345 on the ad.",
+      "dataNotes": "2026-12-07: Kijiji ad 1746947285 posted 2026-12-02. Asking $185,000. No revenue or cash flow figures published. Contact number 825-333-1345 on the ad. | 2026-12-14: Kijiji ad 1746947285 ACTIVE at $165,000 (was $185,000).",
       "sellingReason": "Owner would like to retire."
     },
     {
@@ -11017,11 +11022,12 @@
       "categoryDetail": "Toy and collectibles store",
       "summary": "Turnkey toy and collectibles store in Beverly / Abbotsfield at 4504 118 Avenue NW, asking $60,000 CAD. Owner has operated in the area for over six years with her son and wants to sell before 2027. Sale includes stock, shelves and fixtures; advertised retail inventory value is over $100,000 on one ad and over $120,000 on the other. Vintage and collectible toys (Star Wars, Star Trek, Barbie, Pokemon cards, sports cards, Oilers collectibles and more). Open six days a week. One ad describes about 2,000 sq ft of retail space; the other mentions an 8,000 sq ft property that would be available to rent for $1,600/month plus utilities after the inventory sells.",
       "createdDate": "2026-12-07",
-      "updatedDate": "2026-12-07",
+      "updatedDate": "2026-12-14",
       "listingStatus": "Listed",
       "listingUrls": [
         "https://www.kijiji.ca/v-art-collectibles/edmonton/small-business-for-sale-turn-key/1746721282",
-        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/selling-all-toys-collectable-inventory-for-keco-toys-abbotsfi/1745808196"
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/selling-all-toys-collectable-inventory-for-keco-toys-abbotsfi/1745808196",
+        "https://www.kijiji.ca/v-other-business-industrial/edmonton/keco-toys-collectables-business-inventory-all-for-sale-asap/1747341202"
       ],
       "listingDomainUrls": [
         "https://www.kijiji.ca"
@@ -11051,8 +11057,221 @@
       "saleType": "Business / inventory sale (stock, shelves and fixtures included)",
       "propertyArrangement": "Lease",
       "clientOrContractNotes": null,
-      "dataNotes": "2026-12-07: two Kijiji ads for the same store (1746721282 posted 2026-11-26 and 1745808196 posted 2026-11-06). Asking $60,000 on both. Inventory value advertised as over $100,000 / over $120,000 retail; recorded inventoryValueCAD as 100000 (the lower stated figure). No revenue or cash flow published. Contact Debbie or Cole at 780-984-4560 on one ad.",
+      "dataNotes": "2026-12-07: two Kijiji ads for the same store (1746721282 posted 2026-11-26 and 1745808196 posted 2026-11-06). Asking $60,000 on both. Inventory value advertised as over $100,000 / over $120,000 retail; recorded inventoryValueCAD as 100000 (the lower stated figure). No revenue or cash flow published. Contact Debbie or Cole at 780-984-4560 on one ad. | 2026-12-14: new Kijiji ad 1747341202 (posted 2026-12-11) ACTIVE at $60,000 for the same KeCo Toys store; ad 1746721282 still ACTIVE; ad 1745808196 removed. New ad says owner ready to retire, business gone by January 1st. New URL added.",
       "sellingReason": "Owner is ready to retire and needs to sell before 2027, or the inventory will be packed up."
+    },
+    {
+      "businessName": "Tanning and wellness studio franchise resale — Sherwood Park",
+      "category": "Beauty",
+      "categoryDetail": "Tanning / wellness studio (franchise resale)",
+      "summary": "Existing tanning and wellness franchise location in Sherwood Park, established 2022, asking $75,000 CAD. Revenue $123,000 CAD per last year's financials; cash flow shown as under $50K CAD. Described as around break-even per month with upside to grow sales; several upgrades in the past year; low monthly rent. Furniture and fixtures included. Lease can be renewed to a longer term.",
+      "createdDate": "2026-12-14",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
+      "listingUrls": [
+        "https://canada.businessesforsale.com/canadian/tanning-and-wellness-studio-sherwood-park.aspx"
+      ],
+      "listingDomainUrls": [
+        "https://canada.businessesforsale.com"
+      ],
+      "listingSiteNames": [
+        "BusinessesForSale.com"
+      ],
+      "askingCAD": 75000,
+      "grossRevenueCAD": 123000,
+      "grossRevenueLowCAD": null,
+      "grossRevenueHighCAD": null,
+      "cashFlowSdeCAD": null,
+      "established": "2022",
+      "location": "Sherwood Park, AB",
+      "brokerAgentInfo": "Top Shelf Franchising (BFS listing ID 4031719)",
+      "otherLocationComments": null,
+      "employees": null,
+      "squareFootageSqFt": null,
+      "leaseMonthlyCAD": null,
+      "leaseNotes": "Lease; can be renewed to a longer term. Rent described as low per month (amount not stated).",
+      "inventoryIncluded": null,
+      "inventoryValueCAD": null,
+      "equipmentFixturesIncluded": true,
+      "equipmentFixturesValueCAD": null,
+      "isFranchise": true,
+      "franchiseName": null,
+      "saleType": "Franchise resale",
+      "propertyArrangement": "Lease",
+      "clientOrContractNotes": null,
+      "dataNotes": "2026-12-14: BusinessesForSale listing ID 4031719, tagged New / Quick Sale. Cash flow band 'Under $50K' not entered as a number. Financing: about $50k down needed per listing.",
+      "sellingReason": "Sellers are moving outside of the country."
+    },
+    {
+      "businessName": "Second Cup franchise with drive-thru — Edmonton",
+      "category": "Food",
+      "categoryDetail": "Coffee shop franchise with drive-thru (Second Cup)",
+      "summary": "Established Second Cup franchise with a drive-thru in a prominent Edmonton area, asking $299,000 CAD. Described as having an existing customer base, excellent accessibility, strong brand recognition and surrounding commercial and residential developments. Business sale only. Location, financial statements and confidential details released only after a signed NDA.",
+      "createdDate": "2026-12-14",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
+      "listingUrls": [
+        "https://www.maxwellrealty.ca/listing-pwmls/a2361070-na-edmonton-alberta/"
+      ],
+      "listingDomainUrls": [
+        "https://www.maxwellrealty.ca"
+      ],
+      "listingSiteNames": [
+        "MaxWell Realty"
+      ],
+      "askingCAD": 299000,
+      "grossRevenueCAD": null,
+      "grossRevenueLowCAD": null,
+      "grossRevenueHighCAD": null,
+      "cashFlowSdeCAD": null,
+      "established": null,
+      "location": "Edmonton, AB (address not published)",
+      "brokerAgentInfo": "Mikela Blundon, MaxWell Polaris (MLS® A2361070, Pillar 9)",
+      "otherLocationComments": null,
+      "employees": null,
+      "squareFootageSqFt": null,
+      "leaseMonthlyCAD": null,
+      "leaseNotes": null,
+      "inventoryIncluded": null,
+      "inventoryValueCAD": null,
+      "equipmentFixturesIncluded": null,
+      "equipmentFixturesValueCAD": null,
+      "isFranchise": true,
+      "franchiseName": "Second Cup",
+      "saleType": "Franchise resale (business sale only)",
+      "propertyArrangement": null,
+      "clientOrContractNotes": null,
+      "dataNotes": "2026-12-14: MaxWell IDX listing-pwmls/a2361070 Status Active, listed December 8, 2026. No revenue, cash flow, lease or size published (NDA required). Listing image is illustrative only.",
+      "sellingReason": null
+    },
+    {
+      "businessName": "Profitable franchise business — North Edmonton",
+      "category": "Franchise",
+      "categoryDetail": "Franchise business (brand not named)",
+      "summary": "Fully profitable and well-maintained franchise business in North Edmonton, asking $299,990 CAD. Operating for the past few years and currently owner-operated. Listing cites strong sales, with financial statements available to support and verify the numbers. Franchise brand not named.",
+      "createdDate": "2026-12-14",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
+      "listingUrls": [
+        "https://www.maxwellrealty.ca/listing-ereb/46087387-north-edmonton-edmonton-ab-t/"
+      ],
+      "listingDomainUrls": [
+        "https://www.maxwellrealty.ca"
+      ],
+      "listingSiteNames": [
+        "MaxWell Realty"
+      ],
+      "askingCAD": 299990,
+      "grossRevenueCAD": null,
+      "grossRevenueLowCAD": null,
+      "grossRevenueHighCAD": null,
+      "cashFlowSdeCAD": null,
+      "established": "past few years",
+      "location": "North Edmonton, AB (address not published)",
+      "brokerAgentInfo": "DeGolden Realty (MLS® 46087387)",
+      "otherLocationComments": null,
+      "employees": null,
+      "squareFootageSqFt": null,
+      "leaseMonthlyCAD": null,
+      "leaseNotes": null,
+      "inventoryIncluded": null,
+      "inventoryValueCAD": null,
+      "equipmentFixturesIncluded": null,
+      "equipmentFixturesValueCAD": null,
+      "isFranchise": true,
+      "franchiseName": null,
+      "saleType": "Franchise resale",
+      "propertyArrangement": null,
+      "clientOrContractNotes": null,
+      "dataNotes": "2026-12-14: MaxWell IDX listing-ereb/46087387 Status Active, listed December 1, 2026; also on paranych.com. No revenue, cash flow, lease or size figures published.",
+      "sellingReason": "The owner is ready to pass this opportunity on to the next operator."
+    },
+    {
+      "businessName": "Convenience store, barber shop & café/bar combo — 108A Avenue NW, Edmonton",
+      "category": "Retail",
+      "categoryDetail": "Convenience store + barber shop + café & bar (3 businesses in 1)",
+      "summary": "Three businesses in one at 108A Avenue NW, Edmonton, asking $299,800 CAD: a brand-new convenience store with all equipment, POS, shelves, coolers and stock included; a barber shop with 4 chairs and a hair-washing station; and a café & bar with 2 pool tables. Owner-direct (FSBO) Kijiji ad posted 2026-12-12.",
+      "createdDate": "2026-12-14",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
+      "listingUrls": [
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/opportunity-knocks-convenience-store-barber-shop-cafe-for-sale/1747412556"
+      ],
+      "listingDomainUrls": [
+        "https://www.kijiji.ca"
+      ],
+      "listingSiteNames": [
+        "Kijiji"
+      ],
+      "askingCAD": 299800,
+      "grossRevenueCAD": null,
+      "grossRevenueLowCAD": null,
+      "grossRevenueHighCAD": null,
+      "cashFlowSdeCAD": null,
+      "established": null,
+      "location": "108A Avenue NW, Edmonton, AB",
+      "brokerAgentInfo": null,
+      "otherLocationComments": null,
+      "employees": null,
+      "squareFootageSqFt": null,
+      "leaseMonthlyCAD": null,
+      "leaseNotes": null,
+      "inventoryIncluded": true,
+      "inventoryValueCAD": null,
+      "equipmentFixturesIncluded": true,
+      "equipmentFixturesValueCAD": null,
+      "isFranchise": null,
+      "franchiseName": null,
+      "saleType": null,
+      "propertyArrangement": null,
+      "clientOrContractNotes": null,
+      "dataNotes": "2026-12-14: Kijiji ad 1747412556, status ACTIVE, posted 2026-12-12. Inventory/stock included for the convenience store. No revenue, cash flow, lease or size published.",
+      "sellingReason": null
+    },
+    {
+      "businessName": "Panchitas Taqueria — Latin American restaurant, 113 100 St, Morinville",
+      "category": "Food",
+      "categoryDetail": "Mexican / Latin American restaurant",
+      "summary": "Well-established local Latin American restaurant (Panchitas Taqueria) in Morinville, asking $149,999 CAD. Operates from 1,487 sq ft with leasehold improvements, dine-in seating and a kitchen/service layout. Total monthly lease costs including operating costs under $2,000. All leasehold improvements, furniture, fixtures, equipment and operating assets included. Buyer can continue the concept or convert the space; owner offers hands-on training and transition support.",
+      "createdDate": "2026-12-14",
+      "updatedDate": "2026-12-14",
+      "listingStatus": "Listed",
+      "listingUrls": [
+        "https://www.maxwellrealty.ca/listing-ereb/46015826-113-100-st-morinville-ab-t8r-1k8/",
+        "https://www.kijiji.ca/v-commercial-office-space-for-sale/edmonton/113-morinville-alberta/1746434848"
+      ],
+      "listingDomainUrls": [
+        "https://www.maxwellrealty.ca",
+        "https://www.kijiji.ca"
+      ],
+      "listingSiteNames": [
+        "MaxWell Realty",
+        "Kijiji"
+      ],
+      "askingCAD": 149999,
+      "grossRevenueCAD": null,
+      "grossRevenueLowCAD": null,
+      "grossRevenueHighCAD": null,
+      "cashFlowSdeCAD": null,
+      "established": null,
+      "location": "113 100 St, Morinville, AB T8R 1K8",
+      "brokerAgentInfo": "Century 21 Bravo Realty (MLS® 46015826)",
+      "otherLocationComments": null,
+      "employees": null,
+      "squareFootageSqFt": 1487,
+      "leaseMonthlyCAD": null,
+      "leaseNotes": "Total monthly lease costs, including operating costs, under $2,000.",
+      "inventoryIncluded": null,
+      "inventoryValueCAD": null,
+      "equipmentFixturesIncluded": true,
+      "equipmentFixturesValueCAD": null,
+      "isFranchise": false,
+      "franchiseName": null,
+      "saleType": "Business sale (leasehold improvements, FF&E and operating assets included)",
+      "propertyArrangement": "Lease",
+      "clientOrContractNotes": null,
+      "dataNotes": "2026-12-14: MaxWell IDX listing-ereb/46015826 Status Active at $149,999, listed November 18, 2026; Kijiji DDF ad 1746434848 ACTIVE. Seen in earlier Kijiji crawls (from 2026-11-23) but never added to the file. No revenue or cash flow published.",
+      "sellingReason": null
     }
   ]
 }
